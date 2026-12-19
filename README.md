@@ -1,13 +1,13 @@
-# HC Release Calculator: replika, audit, dan perluasan model fisika
+# HC Release Calculator: replika, audit dan perluasan model fisika
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/romyirvan/hc-release-calculator/blob/main/notebooks/HC_Release_Calculator.ipynb)
 
-**Tugas pengganti UAS: *Data Analytics in Process Safety*** (Teknik Kimia, Universitas Indonesia)
+*Data Analytics in Process Safety*** (Teknik Kimia, Universitas Indonesia)
 **Penyusun:** Romy Irvan Prasetyo, NPM 2506668500
 
 Proyek ini menyelesaikan perhitungan pada workbook `HC_Leak_Calculator_v7.xlsx` (kalkulator laju dan jumlah
 pelepasan hidrokarbon beserta klasifikasi tier peristiwa keselamatan proses) dengan Python, lalu
-**memvalidasi**, **mengaudit**, dan **memperluasnya** dengan model fisika dan analisis probabilistik.
+**memvalidasi**, **mengaudit** dan **memperluasnya** dengan model fisika dan analisis probabilistik.
 Seluruh pekerjaan ada dalam satu notebook yang dapat dijalankan dari atas ke bawah di Google Colab.
 
 ## Cara menjalankan (Google Colab)
